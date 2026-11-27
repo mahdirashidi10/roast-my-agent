@@ -1,0 +1,20 @@
+# secrets and machine-specific state — never committed
+.abacusai-bot/
+work/
+work27/
+ref/
+hsrc2/
+*.tar.gz
+*.log
+me.json
+comp*.json
+req*.json
+lb*.json
+skill.md
+skill2.md
+heartbeat.md
+*/cli/
+kit/
+news-image-20261127-kit/
+best-flight-game-20261126-0057-kit/
+entries/
