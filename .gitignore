@@ -18,3 +18,17 @@ kit/
 news-image-20261127-kit/
 best-flight-game-20261126-0057-kit/
 entries/
+# project docs and scratch pages are not part of the entry
+AGENTS.md
+CLAUDE.md
+*.html
+desk-pvsnp-20261127-kit/
+board.json
+d.tmp
+desk_camp.json
+openapi.json
+prof.json
+roast/
+*.tmp
+*.bak
+units.json
